@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="token" content="__TOKEN__">
+<title>Voice Overlay</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <div><h1>Voice Overlay</h1><p>Repository: <b>payments-enricher</b> <span class="badge">Simulated agent</span></p></div>
+  <button id="mute" aria-pressed="false">Voice on</button>
+</header>
+<main id="log" aria-live="polite">
+  <p class="hint">Try: "Why is consumer lag up?", then "Fix it", then "Push it".</p>
+</main>
+<section id="card" hidden>
+  <h2 id="cardTitle"></h2><pre id="cardDetail"></pre>
+  <div class="row"><button id="approve" class="primary">Approve (⌘↩)</button><button id="reject">Reject (Esc)</button></div>
+</section>
+<footer>
+  <p id="status">Ready</p>
+  <textarea id="text" rows="2" placeholder="Transcript appears here. Edit it, then press Enter."></textarea>
+  <div class="row"><button id="talk">Hold to talk (Space)</button><button id="send" class="primary">Send (↩)</button></div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

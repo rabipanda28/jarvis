@@ -1,0 +1,6 @@
+claude-agent-sdk>=0.2.172,<0.3
+google-api-python-client
+google-auth-oauthlib
+python-telegram-bot[job-queue]>=22,<23
+pytest
+tzdata
